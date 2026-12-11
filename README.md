@@ -60,4 +60,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## Author
-developed by 이재헌
+developed by [이재헌](https://github.com/Leejyun07)
